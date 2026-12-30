@@ -4,4 +4,4 @@
 
 <p align="center"><b>I'm Jünger, research engineer</b></p>
 
-<p align="center">I like distributed systems and cryptography.</p>
+<p align="center">I like distributed systems and cryptography. I'm currently working on making drones unstoppable.</p>
